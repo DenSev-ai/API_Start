@@ -1,0 +1,93 @@
+# Демонстрационный прогон CLI-меню
+Дата: 24.12.2026 17:26
+Команда: python main.py  (вход: 1, https://httpbin.org/json, 2, Italy, 2, Germany, 3, 0)
+Код возврата: 0
+------------------------------------------------------------
+
+
+Меню:
+  1 — GET-запрос по URL
+  2 — Страна
+  3 — Случайная собака
+  0 — Выход
+
+Выберите пункт: URL запроса: Статус 200. Запрос выполнен
+Тип данных: application/json
+Тело ответа:
+{
+  "slideshow": {
+    "author": "Yours Truly",
+    "date": "date of publication",
+    "slides": [
+      {
+        "title": "Wake up to WonderWidgets!",
+        "type": "all"
+      },
+      {
+        "items": [
+          "Why <em>WonderWidgets</em> are great",
+          "Who <em>buys</em> WonderWidgets"
+        ],
+        "title": "Overview",
+        "type": "all"
+      }
+    ],
+    "title": "Sample Slide Show"
+  }
+}
+
+Меню:
+  1 — GET-запрос по URL
+  2 — Страна
+  3 — Случайная собака
+  0 — Выход
+
+Выберите пункт: Введите страну латиницей, например Italy: 
+Страна: Italy
+Официальное название: Italian Republic
+Столица: Rome
+Регион: Europe, Southern Europe
+Языки: Italian
+Валюта: Euro, EUR, €
+Население: 59 554 023
+Площадь: 301 336 км²
+Домен верхнего уровня: .it
+Код страны: IT
+Флаг: https://flagcdn.com/w320/it.png
+
+Меню:
+  1 — GET-запрос по URL
+  2 — Страна
+  3 — Случайная собака
+  0 — Выход
+
+Выберите пункт: Введите страну латиницей, например Italy: 
+Страна: Germany
+Официальное название: Federal Republic of Germany
+Столица: Berlin
+Регион: Europe, Western Europe
+Языки: German
+Валюта: Euro, EUR, €
+Население: 83 240 525
+Площадь: 357 114 км²
+Домен верхнего уровня: .de
+Код страны: DE
+Флаг: https://flagcdn.com/w320/de.png
+
+Меню:
+  1 — GET-запрос по URL
+  2 — Страна
+  3 — Случайная собака
+  0 — Выход
+
+Выберите пункт: Статус 200. Запрос выполнен
+Статус API: success
+Ссылка на изображение: https://images.dog.ceo/breeds/collie/n02106030_5915.jpg
+
+Меню:
+  1 — GET-запрос по URL
+  2 — Страна
+  3 — Случайная собака
+  0 — Выход
+
+Выберите пункт: Выход из программы

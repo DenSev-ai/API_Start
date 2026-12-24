@@ -1,0 +1,29 @@
+# Самопроверка по критериям ДЗ VPd01
+Дата: 24.12.2026 17:26
+Команда: python checks.py
+Код возврата: 0
+------------------------------------------------------------
+
+Самопроверка ДЗ VPd01 «Что такое API и как с ним работать»
+
+[OK  ] 1. Сигнатура http_client.get(url, params=None, timeout=10)
+       параметры функции: ['url', 'params', 'timeout']
+[OK  ] 2. GET dog.ceo: JSON и ссылка на изображение
+       статус 200, поле status=success, ссылка https://images.dog.ceo/breeds/elkhound-norwegian/n02091467_3408.jpg
+[OK  ] 3. Страна Italy: три ключевых поля из JSON
+       common=Italy, capital=Rome, population=59554023, валюта=Euro, EUR, €
+Страна «Zzzzzland» не найдена в справочнике
+[OK  ] 4. Неизвестная страна: код 404 без трейсбека
+       код ответа 404, fetch_country вернул None
+[OK  ] 5. Погода: temperature_2m, relative_humidity_2m, wind_speed_10m
+       Уфа, Россия, температура -9.4 °C, влажность 71 %, ветер 5.4 km/h
+[OK  ] 6. POST на httpbin.org/post возвращает отправленное тело
+       статус 200, поле json={'city': 'Ufa', 'lesson': 'VPd01'}
+[OK  ] 7. Проверка статуса на httpbin.org/status/404
+       status_ok=False, строка: Статус 404. Ошибка сервера, причина: Not Found
+[OK  ] 8. Меню main.py содержит пункты 1, 2, 3, 0
+       все четыре пункта на месте
+
+Наблюдение: https://restcountries.com/v3.1/name/Italy -> HTTP 200, success=False, код ошибки countries.version_deprecated
+
+Итог: пройдено 8 из 8 проверок
