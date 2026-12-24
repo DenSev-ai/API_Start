@@ -2,7 +2,7 @@
 
 Урок: <https://university.zerocoder.ru/pl/teach/control/lesson/view?id=349871443&editMode=0>
 
-Трек: средний уровень плюс обязательный минимум. Живой прогон выполнен 24.12.2026.
+Трек: средний уровень плюс обязательный минимум. 
 
 ## Что сделано
 
@@ -99,5 +99,5 @@ python checks.py
 
 ## Что сдаётся
 
-Репозиторий <https://github.com/DenSev-ai/API_Start>, ветка `main`, один коммит. Внутри код `main.py`, `http_client.py`, `country_info.py`, `weather_info.py`, `console.py`, `checks.py`, список зависимостей `requirements.txt`, `README.md` и три файла прогонов в `docs/`. Скриншоты не прикладываются, потому что формат сдачи допускает репозиторий вместо скриншотов терминала.
+Репозиторий <https://github.com/DenSev-ai/API_Start>, ветка `main`, один коммит. Внутри код `main.py`, `http_client.py`, `country_info.py`, `weather_info.py`, `console.py`, `checks.py`, список зависимостей `requirements.txt`, `README.md` и три файла прогонов в `docs/`
 
